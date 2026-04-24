@@ -112,6 +112,7 @@ int main(void)
     BigInt_t b = parse_big_int(t);
     BigInt_t c = mult_big_int(a, b);
 
+    printf("Hello Doctor\n");
     print_big_int(a);
     print_big_int(b);
     print_big_int(c);
